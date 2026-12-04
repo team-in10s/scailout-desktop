@@ -1,0 +1,19 @@
+{
+  "name": "scailout",
+  "description": "Scailout MCP plugins: customer (scailout-client) and operator (scailout-admin)",
+  "owner": { "name": "in10s", "url": "https://github.com/team-in10s" },
+  "plugins": [
+    {
+      "name": "scailout-client",
+      "source": "./plugins/scailout-client",
+      "description": "우리 회사 할 일·연락 중인 고객·전략·미팅·리드 읽기와 아티팩트. 로그인(OAuth)으로 연결해요.",
+      "category": "productivity"
+    },
+    {
+      "name": "scailout-admin",
+      "source": "./plugins/scailout-admin",
+      "description": "Scailout 운영자(AM) 아티팩트 관리. 로그인(OAuth) 또는 개인 토큰으로 연결해요.",
+      "category": "productivity"
+    }
+  ]
+}

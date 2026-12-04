@@ -1,0 +1,6 @@
+{
+  "name": "scailout-admin",
+  "version": "0.1.0",
+  "description": "Scailout 운영자 MCP: 아티팩트 만들기·게시·공유·회수.",
+  "author": { "name": "in10s" }
+}

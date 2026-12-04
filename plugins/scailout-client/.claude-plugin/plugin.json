@@ -1,0 +1,6 @@
+{
+  "name": "scailout-client",
+  "version": "0.1.0",
+  "description": "Scailout 고객 MCP: 우리 회사 데이터 읽기와 아티팩트. 승인·답변은 웹에서 해요.",
+  "author": { "name": "in10s" }
+}
