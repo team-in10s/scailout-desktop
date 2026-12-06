@@ -24,6 +24,8 @@ staging에 붙일 때는 Claude Code를 띄우기 전에 `export SCAILOUT_MCP_UR
 
 ## Claude·ChatGPT·Cursor에서 직접 연결
 
+앱별 단계 안내: [guides/connect-ai.md](guides/connect-ai.md) (AI 앱에 이 문서 주소를 주면 대신 안내해 줘요)
+
 | 앱 | 넣을 주소 |
 |---|---|
 | 고객 | `https://mcp.scailout.com/mcp/client` |
