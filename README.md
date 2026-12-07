@@ -7,8 +7,10 @@ Scailout 공개 배포 저장소예요. 코드는 비공개 저장소에 있고,
 [Releases](https://github.com/team-in10s/scailout-desktop/releases/latest)에서 `Scailout_<버전>_aarch64.dmg`를 받아요. Apple Silicon(M1 이상) 전용이에요.
 
 1. dmg를 열고 Scailout을 응용 프로그램 폴더로 끌어다 놓아요.
-2. 처음 열 때 경고가 뜨면 시스템 설정 → 개인정보 보호 및 보안 → "그래도 열기"를 눌러요. Apple 공증 전이라 한 번 필요해요.
+2. 처음 한 번은 Finder → 응용 프로그램에서 Scailout을 **우클릭 → 열기 → 열기**로 열어요. 그래도 막히면 시스템 설정 → 개인정보 보호 및 보안 → "그래도 열기"를 눌러요. 회사 자체 서명 앱이라(Apple 공증 전) 처음 한 번만 필요해요.
 3. 회사 Google 계정으로 로그인해요.
+
+0.1.2부터 앱이 스스로 업데이트해요. 켤 때 새 버전이 있으면 먼저 바꾸고 열고, 켜 둔 동안에는 쓰지 않을 때(회의 녹음 중이 아닐 때) 알림 후 잠깐 다시 열려요. 업데이트 정보: [`updates/latest.json`](updates/latest.json)
 
 ## Claude Code 플러그인
 

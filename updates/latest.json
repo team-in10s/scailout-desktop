@@ -1,0 +1,11 @@
+{
+  "version": "0.1.2",
+  "notes": "자동 업데이트·자체 서명·스쿠 AI 메뉴",
+  "pub_date": "2026-12-07T11:42:33Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUkhEd3hSNWppMzdHQUdwNFVtdFQ1L2t2SkRkTkN5MXpJMGJVdnlyRmVpdktqaXh4MW5xdms1QVp6M2FoUTZpWE0yS3NGUlNuRzIxYWY1UDFSc2twd0ZFU0JEUVF0d0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQzNjA1CWZpbGU6U2NhaWxvdXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yCjZoSU1NbHB6U21Zdmd6cVkvcXFWdnhVTDBLWlVBZFRuWXJpeXZXeTltQjZ5TU9GVFpLaUhaUFJKVEgrZlk5cllvNlpxRlVheTMxRTJHNmJVcTRabkFRPT0K",
+      "url": "https://github.com/team-in10s/scailout-desktop/releases/download/desktop-v0.1.2/Scailout.app.tar.gz"
+    }
+  }
+}
