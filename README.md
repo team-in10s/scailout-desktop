@@ -4,7 +4,15 @@ Scailout 공개 배포 저장소예요. 코드는 비공개 저장소에 있고,
 
 ## Mac 앱 (운영자용)
 
-[Releases](https://github.com/team-in10s/scailout-desktop/releases/latest)에서 `Scailout_<버전>_aarch64.dmg`를 받아요. Apple Silicon(M1 이상) 전용이에요.
+Apple Silicon(M1 이상) 전용이에요. 터미널에 한 줄 붙여 넣으면 최신 버전을 받아 설치하고 열어요 (관리자 웹 "Mac 앱 설치" 버튼이 이 명령을 복사해 줘요):
+
+```
+curl -fsSL https://raw.githubusercontent.com/team-in10s/scailout-desktop/main/install.sh | sh
+```
+
+`updates/latest.json`이 가리키는 이 저장소 릴리스만 받고, 서명을 확인한 뒤 `/Applications`(쓸 수 없으면 `~/Applications`)에 넣어요. 앱은 `app.scailout.com` 계정으로 로그인해요.
+
+손으로 설치하려면 [Releases](https://github.com/team-in10s/scailout-desktop/releases/latest)에서 `Scailout_<버전>_aarch64.dmg`를 받아요.
 
 1. dmg를 열고 Scailout을 응용 프로그램 폴더로 끌어다 놓아요.
 2. 처음 한 번은 Finder → 응용 프로그램에서 Scailout을 **우클릭 → 열기 → 열기**로 열어요. 그래도 막히면 시스템 설정 → 개인정보 보호 및 보안 → "그래도 열기"를 눌러요. 회사 자체 서명 앱이라(Apple 공증 전) 처음 한 번만 필요해요.
