@@ -16,7 +16,10 @@ case "$URL" in https://github.com/team-in10s/scailout-desktop/releases/download/
 echo "Scailout $VER 받는 중…"
 curl -fL --progress-bar "$URL" -o "$TMP/app.tar.gz"
 tar -xzf "$TMP/app.tar.gz" -C "$TMP"
-codesign --verify --deep --strict "$TMP/Scailout.app"
+# 우리 자체 서명 인증서(SHA-1 고정)로 서명된 앱만. 다른 서명·ad-hoc 은 거부한다. 인증서를 바꾸면 이 값도 바꾼다.
+codesign --verify --deep --strict \
+  -R='identifier "com.scailout.desktop" and certificate root = H"f7382b9ad202fce01df218165fb97777eb5250fd"' \
+  "$TMP/Scailout.app" || { echo "앱 서명이 Scailout 것이 아니에요. 설치를 멈춰요." >&2; exit 1; }
 
 DEST=/Applications
 [ -w "$DEST" ] || { DEST="$HOME/Applications"; mkdir -p "$DEST"; }
