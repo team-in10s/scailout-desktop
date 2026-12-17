@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "운영 출시: app.scailout.com 로그인, 회의 녹음기 포함",
-  "pub_date": "2026-12-11T02:21:56Z",
+  "version": "0.1.5",
+  "notes": "Claude Code(터미널)에 Scailout 플러그인·MCP 자동 설치 (#35)",
+  "pub_date": "2026-12-17T04:55:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUkhEd3hSNWppMzhuZDY3NGw0ZDR0NUYyVTkvUVNwSnlGMm41MkJmZzNIYnlnR1VUNHhLa3plZHRpODdNWm1vNk42cFFscUE4dnhZVDBVdy91dXBiOHBqclVzYm1LZEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU1NjY3CWZpbGU6U2NhaWxvdXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40Cm5xOTBmN2F4YzVFYWdsQVlIbkNwTENzYUtQd0FLaEY1eHNkRjRpZkdFY2xjSjQ4TFY0b1BaVm85VlRMbDdFQ2lMa1RtVnhWSDFrWUpsZkV3OTlLN0JRPT0K",
-      "url": "https://github.com/team-in10s/scailout-desktop/releases/download/desktop-v0.1.4/Scailout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUkhEd3hSNWppM3luR0pJQ0N4L205TUtMYldZamFvQlBGd0dray9mMVpNZjdaUEZUWnl4S1NEQmkwOXM4WnN3T0ZpSnk2V0ZIUHhGTjM3NDF0K2hIYXpXZVV0UnpEN2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgwNzgxCWZpbGU6U2NhaWxvdXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS41CjQrcE5ad2N3c2hTVE1kNDIzTWJ2MThvWHN2S3kwbVVKWGxXZ2luK0tpd1ZIOElEc0xHQTRDRGEzUldWZE5XcXd0c0w3NG9RNjBwRG9DVVFUeVZPL0FnPT0K",
+      "url": "https://github.com/team-in10s/scailout-desktop/releases/download/desktop-v0.1.5/Scailout.app.tar.gz"
     }
   }
 }
